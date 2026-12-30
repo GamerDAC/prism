@@ -20,7 +20,7 @@ Prism is designed around a simple idea: your AI workspace should feel like a des
 
 > **Important:** Prism is currently packaged as an Electron desktop application with macOS-specific Cleaner features. The AI chat interface can also be run in a regular browser, but the native Mac controls and cache maintenance require the desktop app on macOS.
 
-![Download](assets/Download-Button-Logo-Background-PNG-Image.webp)
+[![Download](assets/Download-Button-Logo-Background-PNG-Image.webp)](https://github.com/GamerDAC/prism/releases/latest)
 
 ---
 
